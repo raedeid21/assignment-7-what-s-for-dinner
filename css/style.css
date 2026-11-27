@@ -1,0 +1,233 @@
+
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'ay7ada';
+    src: url(../fonts/StackSansText-VariableFont_wght.ttf);
+}
+body{
+    background-color: #FFFBEA;
+}
+
+/* Colors */
+
+.bg-orange {
+    background-color: #f6350a;
+}
+
+.bg-ff {
+    background-color: #FFF9EB;
+}
+
+/* Width */
+
+.w-50px {
+    width: 50px;
+    height: 50px;
+}
+
+.w-80 {
+    width: 200px;
+}
+
+/* Recipe Image */
+
+.img-1 {
+    width: 100%;
+    height: 650px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.img-1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Ingredients */
+
+.ss {
+    background-color: #FF4A20;
+    padding: 7px;
+    margin-right: 10px;
+    border-radius: 50%;
+    color: white;
+}
+
+/* Section Spacing */
+
+.mt-10 {
+    margin-top: 100px;
+}
+
+/* Instructions */
+
+.tap-2 ul li span {
+    padding: 10px;
+    color: white;
+    background-color: #FF4A20;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+/* Tabs */
+
+.tap-2,
+.tap-1,
+.tap-3,
+.tap-4 {
+    height: 350px;
+    overflow-y: auto;
+    border-radius: 20px;
+}
+
+/* Button */
+
+.btn {
+    border: #FF4A20 1px solid;
+    color: white;
+    background: linear-gradient( #FF4A20, #F23F00);
+    transition: all .5s ease-in;
+}
+.btn:hover{
+    transform: scale(1.1);
+    background-color: #f6350a;
+    color: white;
+}
+
+/* Nutrition */
+
+.w-40 {
+    width: 100%;
+}
+
+.ddd {
+    padding: 20px;
+    background-color: #F9FAFB;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.sp-keper {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+
+    .img-1 {
+        height: 500px;
+    }
+
+    .mt-10 {
+        margin-top: 80px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .img-1 {
+        height: 450px;
+    }
+
+    .tap-2,
+    .tap-1,
+    .tap-3,
+    .tap-4 {
+        height: 300px;
+    }
+
+    .sp-keper {
+        font-size: 16px;
+    }
+
+    .ddd {
+        padding: 12px;
+    }
+
+    .w-80 {
+        width: auto;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .img-1 {
+        height: 400px;
+    }
+
+    .tap-2,
+    .tap-1,
+    .tap-3,
+    .tap-4 {
+        height: 280px;
+    }
+
+    .ddd {
+        padding: 10px;
+    }
+
+    .sp-keper {
+        font-size: 14px;
+    }
+
+}
+.iii span{
+   padding: 3px;
+    background-color: #E17100;
+    border-radius: 15px;
+    color: white;
+
+}
+.iii{
+    background-color: #FFFBEB;
+    padding: 20px;
+    border-radius: 20px;
+    width: 80%;
+    border-left: solid #E17100 5px;
+    margin-bottom: 10px;
+}
+.nav-link{
+    color: gray;
+
+}
+.nav-link .active{
+    color: #F23F00;
+}
+.nav-link:hover{
+    color: black;
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: #F23F00;
+    bottom: 0px;
+    left: 0;
+    
+    
+}
+.i-nav:hover{
+    color: #F23F00;
+
+}
+.i-detels span{
+    color: #F23F00;
+    padding: 10px;
+    background-color: #FFEDD4;
+    border-radius: 10px;
+    font-size: 16px;
+}
